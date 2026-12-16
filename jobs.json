@@ -1,7 +1,228 @@
 {
-  "lastUpdated": "2026-12-16 00:01 EAT",
-  "totalJobs": 47,
+  "lastUpdated": "2026-12-16 15:05 EAT",
+  "totalJobs": 60,
   "jobs": [
+    {
+      "id": 8564451,
+      "title": "ICT Officer Job ORPP",
+      "company": "Kenya",
+      "location": "Nairobi",
+      "type": "Full-time",
+      "category": "Software Development",
+      "daysAgo": 0,
+      "posted": "2026-12-16",
+      "source": "Corporate Staffing",
+      "sourceUrl": "https://www.corporatestaffing.co.ke/job/ict-officer-job-orpp/",
+      "applyUrl": "https://www.corporatestaffing.co.ke/job/ict-officer-job-orpp/",
+      "description": "IT Jobs, ORPP Jobs. The ICT Officer develops and maintains information systems, configures ICT infrastructure, and provides user support/training, requiring a Computer Science, IT, or BBIT degree (C#/.NET, Angular, SQL Server, or open-source stack experience advantageous) and Chapter Six compliance. Full-time role in Nairobi.",
+      "responsibilities": [],
+      "requirements": [],
+      "howToApply": "https://www.orpp.or.ke/careers/"
+    },
+    {
+      "id": 1887187,
+      "title": "ICT Trainers - 8 Posts",
+      "company": "Wote Technical Training Institute",
+      "location": "Nairobi",
+      "type": "Full-time",
+      "category": "Software Development",
+      "daysAgo": 0,
+      "posted": "2026-12-16",
+      "source": "MyJobMag",
+      "sourceUrl": "https://www.myjobmag.co.ke/job/ict-trainers-8-posts-wote-technical-training-institute",
+      "applyUrl": "https://www.myjobmag.co.ke/job/ict-trainers-8-posts-wote-technical-training-institute",
+      "description": "",
+      "responsibilities": [],
+      "requirements": [],
+      "howToApply": "Visit the MyJobMag listing page for full details and to apply."
+    },
+    {
+      "id": 6980183,
+      "title": "Cyber Security Analyst",
+      "company": "Britam",
+      "location": "Nairobi",
+      "type": "Full-time",
+      "category": "Cybersecurity",
+      "daysAgo": 0,
+      "posted": "2026-12-16",
+      "source": "MyJobMag",
+      "sourceUrl": "https://www.myjobmag.co.ke/job/cyber-security-analyst-britam-1",
+      "applyUrl": "https://www.myjobmag.co.ke/job/cyber-security-analyst-britam-1",
+      "description": "",
+      "responsibilities": [],
+      "requirements": [],
+      "howToApply": "Visit the MyJobMag listing page for full details and to apply."
+    },
+    {
+      "id": 6297132,
+      "title": "Systems Auditor",
+      "company": "Metropol Corporation Ltd",
+      "location": "Nairobi",
+      "type": "Full-time",
+      "category": "Software Development",
+      "daysAgo": 0,
+      "posted": "2026-12-16",
+      "source": "MyJobMag",
+      "sourceUrl": "https://www.myjobmag.co.ke/job/systems-auditor-metropol-corporation-ltd",
+      "applyUrl": "https://www.myjobmag.co.ke/job/systems-auditor-metropol-corporation-ltd",
+      "description": "",
+      "responsibilities": [],
+      "requirements": [],
+      "howToApply": "Visit the MyJobMag listing page for full details and to apply."
+    },
+    {
+      "id": 6590707,
+      "title": "Internship- Information, Communication & Technology (ICT)",
+      "company": "Office of the Director of Public Prosecutions",
+      "location": "Nairobi",
+      "type": "Full-time",
+      "category": "Software Development",
+      "daysAgo": 0,
+      "posted": "2026-12-16",
+      "source": "MyJobMag",
+      "sourceUrl": "https://www.myjobmag.co.ke/job/internship-information-communication-and-technology-ict-office-of-the-director-of-public-prosecutions",
+      "applyUrl": "https://www.myjobmag.co.ke/job/internship-information-communication-and-technology-ict-office-of-the-director-of-public-prosecutions",
+      "description": "",
+      "responsibilities": [],
+      "requirements": [],
+      "howToApply": "Visit the MyJobMag listing page for full details and to apply."
+    },
+    {
+      "id": 2238149,
+      "title": "Snowflake/DBT Engineer",
+      "company": "Plan International",
+      "location": "Nairobi",
+      "type": "Full-time",
+      "category": "Data Engineering",
+      "daysAgo": 0,
+      "posted": "2026-12-16",
+      "source": "MyJobMag",
+      "sourceUrl": "https://www.myjobmag.co.ke/job/snowflake-dbt-engineer-plan-international",
+      "applyUrl": "https://www.myjobmag.co.ke/job/snowflake-dbt-engineer-plan-international",
+      "description": "",
+      "responsibilities": [],
+      "requirements": [],
+      "howToApply": "Visit the MyJobMag listing page for full details and to apply."
+    },
+    {
+      "id": 9245195,
+      "title": "Quality Assurance (QA) & DevOps Engineer",
+      "company": "Palladium International",
+      "location": "Nairobi",
+      "type": "Full-time",
+      "category": "Cloud / DevOps",
+      "daysAgo": 0,
+      "posted": "2026-12-16",
+      "source": "MyJobMag",
+      "sourceUrl": "https://www.myjobmag.co.ke/job/quality-assurance-qa-and-devops-engineer-palladium-international",
+      "applyUrl": "https://www.myjobmag.co.ke/job/quality-assurance-qa-and-devops-engineer-palladium-international",
+      "description": "",
+      "responsibilities": [],
+      "requirements": [],
+      "howToApply": "Visit the MyJobMag listing page for full details and to apply."
+    },
+    {
+      "id": 2616982,
+      "title": "Software Developer & Integration Specialist",
+      "company": "Palladium International",
+      "location": "Nairobi",
+      "type": "Full-time",
+      "category": "Systems Integration",
+      "daysAgo": 0,
+      "posted": "2026-12-16",
+      "source": "MyJobMag",
+      "sourceUrl": "https://www.myjobmag.co.ke/job/software-developer-and-integration-specialist-palladium-international",
+      "applyUrl": "https://www.myjobmag.co.ke/job/software-developer-and-integration-specialist-palladium-international",
+      "description": "",
+      "responsibilities": [],
+      "requirements": [],
+      "howToApply": "Visit the MyJobMag listing page for full details and to apply."
+    },
+    {
+      "id": 6974600,
+      "title": "Software Developer & Interoperability Specialist",
+      "company": "Palladium International",
+      "location": "Nairobi",
+      "type": "Full-time",
+      "category": "Software Development",
+      "daysAgo": 0,
+      "posted": "2026-12-16",
+      "source": "MyJobMag",
+      "sourceUrl": "https://www.myjobmag.co.ke/job/software-developer-and-interoperability-specialist-palladium-international",
+      "applyUrl": "https://www.myjobmag.co.ke/job/software-developer-and-interoperability-specialist-palladium-international",
+      "description": "",
+      "responsibilities": [],
+      "requirements": [],
+      "howToApply": "Visit the MyJobMag listing page for full details and to apply."
+    },
+    {
+      "id": 3967465,
+      "title": "AI Video Content Creator (Real Estate)",
+      "company": "Vellmont Advisory Ltd",
+      "location": "Nairobi",
+      "type": "Full-time",
+      "category": "Software Development",
+      "daysAgo": 0,
+      "posted": "2026-12-16",
+      "source": "MyJobMag",
+      "sourceUrl": "https://www.myjobmag.co.ke/job/ai-video-content-creator-real-estate",
+      "applyUrl": "https://www.myjobmag.co.ke/job/ai-video-content-creator-real-estate",
+      "description": "",
+      "responsibilities": [],
+      "requirements": [],
+      "howToApply": "Visit the MyJobMag listing page for full details and to apply."
+    },
+    {
+      "id": 4361534,
+      "title": "Microsoft 365 Information Architect – SharePoint & Content Governance",
+      "company": "International Rescue Committee",
+      "location": "Nairobi",
+      "type": "Full-time",
+      "category": "Architecture",
+      "daysAgo": 0,
+      "posted": "2026-12-16",
+      "source": "MyJobMag",
+      "sourceUrl": "https://www.myjobmag.co.ke/job/microsoft-365-information-architect-sharepoint-and-content-governance-international-rescue-committee",
+      "applyUrl": "https://www.myjobmag.co.ke/job/microsoft-365-information-architect-sharepoint-and-content-governance-international-rescue-committee",
+      "description": "",
+      "responsibilities": [],
+      "requirements": [],
+      "howToApply": "Visit the MyJobMag listing page for full details and to apply."
+    },
+    {
+      "id": 5697326,
+      "title": "Application Support Specialist, Digital Workplace Platforms",
+      "company": "International Rescue Committee",
+      "location": "Nairobi",
+      "type": "Full-time",
+      "category": "Software Development",
+      "daysAgo": 0,
+      "posted": "2026-12-16",
+      "source": "MyJobMag",
+      "sourceUrl": "https://www.myjobmag.co.ke/job/application-support-specialist-digital-workplace-platforms-international-rescue-committee",
+      "applyUrl": "https://www.myjobmag.co.ke/job/application-support-specialist-digital-workplace-platforms-international-rescue-committee",
+      "description": "",
+      "responsibilities": [],
+      "requirements": [],
+      "howToApply": "Visit the MyJobMag listing page for full details and to apply."
+    },
+    {
+      "id": 7829541,
+      "title": "Systems Coordinator - Kenya",
+      "company": "BURN",
+      "location": "Nairobi",
+      "type": "Full-time",
+      "category": "Software Development",
+      "daysAgo": 0,
+      "posted": "2026-12-16",
+      "source": "MyJobMag",
+      "sourceUrl": "https://www.myjobmag.co.ke/job/systems-coordinator-kenya-burn",
+      "applyUrl": "https://www.myjobmag.co.ke/job/systems-coordinator-kenya-burn",
+      "description": "",
+      "responsibilities": [],
+      "requirements": [],
+      "howToApply": "Visit the MyJobMag listing page for full details and to apply."
+    },
     {
       "id": 6793709,
       "title": "Property Manager",
@@ -88,7 +309,7 @@
       "howToApply": "Visit the MyJobMag listing page for full details and to apply."
     },
     {
-      "id": 1908116,
+      "id": 9912824,
       "title": "Senior ICT Officers Job KNEC",
       "company": "Kenya",
       "location": "Nairobi",
@@ -112,7 +333,7 @@
       "howToApply": "Interested and qualified applicants should fill and submit the Application for Application forEmployment Form KNEC 2A– (External applicants), application letter, accompanied by certified copies of academic and professional certificates, detailed curriculum vitae giving information on  daytime teleph"
     },
     {
-      "id": 9023749,
+      "id": 8276827,
       "title": "ICT Business Partner Job WTS Energy",
       "company": "Kenya",
       "location": "Nairobi",
@@ -142,7 +363,7 @@
       "howToApply": "Click here to apply"
     },
     {
-      "id": 4409704,
+      "id": 7308739,
       "title": "Frappe ERPNext Developer",
       "company": "AQIQ Solutions Limited",
       "location": "Nairobi",
@@ -159,7 +380,7 @@
       "howToApply": "Visit the MyJobMag listing page for full details and to apply."
     },
     {
-      "id": 5167080,
+      "id": 781912,
       "title": "Data Analyst",
       "company": "Nexus Staffing Solutions",
       "location": "Nairobi",
@@ -176,7 +397,7 @@
       "howToApply": "Visit the MyJobMag listing page for full details and to apply."
     },
     {
-      "id": 3861598,
+      "id": 3720904,
       "title": "Information Systems Auditor",
       "company": "M.P. Shah Hospital",
       "location": "Nairobi",
@@ -193,7 +414,7 @@
       "howToApply": "Visit the MyJobMag listing page for full details and to apply."
     },
     {
-      "id": 8856971,
+      "id": 4765470,
       "title": "ABAP Developer",
       "company": "Devki Group of Companies",
       "location": "Nairobi",
@@ -210,7 +431,7 @@
       "howToApply": "Visit the MyJobMag listing page for full details and to apply."
     },
     {
-      "id": 9804928,
+      "id": 5493323,
       "title": "Attachee - ICT - 10 Posts",
       "company": "National Housing Corporation (NHC)",
       "location": "Nairobi",
@@ -227,7 +448,7 @@
       "howToApply": "Visit the MyJobMag listing page for full details and to apply."
     },
     {
-      "id": 4439451,
+      "id": 8999403,
       "title": "ICT Officer",
       "company": "Office of the Registrar of Political Parties",
       "location": "Nairobi",
@@ -244,7 +465,7 @@
       "howToApply": "Visit the MyJobMag listing page for full details and to apply."
     },
     {
-      "id": 5760160,
+      "id": 1678607,
       "title": "Information Technology - IT Manager",
       "company": "Radisson Hotel Group",
       "location": "Nairobi",
@@ -261,7 +482,7 @@
       "howToApply": "Visit the MyJobMag listing page for full details and to apply."
     },
     {
-      "id": 9291307,
+      "id": 523832,
       "title": "Test Developer II- English, Biology, German, French, Special Needs Education, Mandarin, Arabic, Computer Studies, Arts and Craft, Music, Geography,  Physical & Health Education (PHE).",
       "company": "Kenya National Examinations Council (KNEC)",
       "location": "Nairobi",
@@ -278,7 +499,7 @@
       "howToApply": "Visit the MyJobMag listing page for full details and to apply."
     },
     {
-      "id": 8638185,
+      "id": 8132113,
       "title": "ICT Officer II-Information Systems Development (3 Posts), Infrastructure & Shared Services (3 Posts) Information System Security (1 Posts)",
       "company": "Kenya National Examinations Council (KNEC)",
       "location": "Nairobi",
@@ -295,7 +516,7 @@
       "howToApply": "Visit the MyJobMag listing page for full details and to apply."
     },
     {
-      "id": 3836737,
+      "id": 9806164,
       "title": "Senor ICT Officers-Information Systems Development (1 Post), Data Base Administrator (1 Post), Infrastructure & Shared Services (1 Post)",
       "company": "Kenya National Examinations Council (KNEC)",
       "location": "Nairobi",
@@ -312,7 +533,7 @@
       "howToApply": "Visit the MyJobMag listing page for full details and to apply."
     },
     {
-      "id": 4105741,
+      "id": 6618617,
       "title": "Assistant Director ICT, Management Information Systems",
       "company": "Kenya National Examinations Council (KNEC)",
       "location": "Nairobi",
@@ -329,7 +550,7 @@
       "howToApply": "Visit the MyJobMag listing page for full details and to apply."
     },
     {
-      "id": 8565334,
+      "id": 9987883,
       "title": "Systems Engineer (Commercial) - Kenya",
       "company": "Fortinet",
       "location": "Nairobi",
@@ -533,7 +754,7 @@
       "howToApply": "Visit the MyJobMag listing page for full details and to apply."
     },
     {
-      "id": 2111960,
+      "id": 3311785,
       "title": "Principal Software Developer Job Britam",
       "company": "Kenya",
       "location": "Nairobi",
@@ -647,7 +868,7 @@
       "howToApply": "Visit the MyJobMag listing page for full details and to apply."
     },
     {
-      "id": 6662574,
+      "id": 7411875,
       "title": "Senior IT & Odoo Developer Job (200K)",
       "company": "Kenya",
       "location": "Nairobi",
@@ -755,7 +976,7 @@
       "howToApply": "Visit the MyJobMag listing page for full details and to apply."
     },
     {
-      "id": 9728523,
+      "id": 7349138,
       "title": "Associate Specialist, ICT Security Services Job Strathmore University",
       "company": "Kenya",
       "location": "Nairobi",
@@ -774,7 +995,7 @@
       "howToApply": "Click here to apply"
     },
     {
-      "id": 7000356,
+      "id": 5016107,
       "title": "Specialist, ICT Security Job Strathmore University",
       "company": "Kenya",
       "location": "Nairobi",
@@ -793,7 +1014,7 @@
       "howToApply": "Click here to apply"
     },
     {
-      "id": 7834952,
+      "id": 6757195,
       "title": "Field Operations Engineer – Fibre (Centra Rift)",
       "company": "HCS Affiliates Group",
       "location": "Nairobi",
@@ -810,7 +1031,7 @@
       "howToApply": "Visit the MyJobMag listing page for full details and to apply."
     },
     {
-      "id": 8754286,
+      "id": 1058193,
       "title": "Junior IT Systems Administrator Job Airflo",
       "company": "Kenya",
       "location": "Nairobi",
@@ -840,7 +1061,7 @@
       "howToApply": "Click here to apply"
     },
     {
-      "id": 6633439,
+      "id": 3420142,
       "title": "Investment Analyst",
       "company": "Vellmont Advisory Ltd",
       "location": "Nairobi",
